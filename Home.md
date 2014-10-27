@@ -1,1 +1,3 @@
-Welcome to the Prana wiki!
+Prana is a Karyon & Zuul based standalone Java server application that provides Eureka and proxy services when bundled into an AMI.
+
+Prana registers the parent application with Eureka and provides healthcheck/discovery status update functionality. Prana is registered as a linux service and accepts HTTP requests for various platform related CRUD operations. Prana can also proxy requests to any other web service that is registered with Eureka.
