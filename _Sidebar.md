@@ -1,4 +1,4 @@
-* [[Overview]]
+* [[Home]]
 * [[History]]
 * [[Features]]
 * [[Usage]]
