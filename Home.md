@@ -1,4 +1,4 @@
-Prana is a Karyon & Zuul based standalone Java server application that provides [Eureka](https://github.com/Netflix/eureka) and proxy services when bundled into an AMI.
+Prana is a [Karyon](https://github.com/Netflix/karyon) & Zuul based standalone Java server application that provides [Eureka](https://github.com/Netflix/eureka) and proxy services when bundled into an AMI.
 
 As a sidecar application, Prana is conceptually “attached” to the main application and complements it by providing features that are otherwise available as libraries within a JVM-based application.
 
