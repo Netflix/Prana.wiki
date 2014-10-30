@@ -1,5 +1,5 @@
 * [[Home]]
-* [[History]]
 * [[Features]]
-* [[Usage]]
+* [[Getting Started]]
+* [[History]]
 * [[FAQ]]
