@@ -2,8 +2,8 @@
 ###Discovery Registration
 Prana registers the parent application with discovery and hence makes the parent application “discoverable” inside Netflix infrastructure.
 
-###Atlas integration
-Prana provides an HTTP endpoint using which the parent application can publish metrics to Atlas.
+<!--- ###Atlas integration
+Prana provides an HTTP endpoint using which the parent application can publish metrics to Atlas. -->
 
 ###Proxy
 Prana proxies requests to other micro-services using Hystrix and NIWS hence enabling the parent application to invoke other micro-services inside Netflix using the same resilient stack as used by other JVM based applications.
