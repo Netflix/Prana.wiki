@@ -12,7 +12,7 @@ Prana proxies requests to other micro-services using [Hystrix](https://github.co
 Advertises the healthcheck endpoint to Eureka and provides an extensible healthcheck implementation, which involves checking the health of the parent application.
 
 ###Admin UI
-Because Prana is a (Karyon)[https://github.com/Netflix/karyon] application, it comes with an administration UI (:8077)
+Because Prana is a [Karyon](https://github.com/Netflix/karyon) application, it comes with an administration UI (:8077)
 
 ###Hermes Asset Download
 Prana can use Hermes to download assets on the local filesystem, which can be used by the parent application by convention.
