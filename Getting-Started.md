@@ -10,3 +10,4 @@ Prana supports the following command line arguments -
 -p (--http-port-api) N : Http Port of Prana Serve
 ```
 
+Users could choose to use upstart, systemd or any other appropriate process supervision mechanism to run Prana.
