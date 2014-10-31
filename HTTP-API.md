@@ -80,9 +80,9 @@ GET /healthcheck HTTP/1.1
 ```
 Prana makes an http connection to the app on behalf it has to report health checks when the ```/healthcheck``` endpoint is requested.
 
-The URL of the application running alongside Prana could be configured via a Dynamic Property which could be simply done via passing a JVM configuration like ```-Dprana.host.healthcheck.url=http://localhost:5050/status"```
+The URL of the application running alongside Prana could be configured via a Dynamic Property which could be simply done via passing a JVM configuration like ```"-Dprana.host.healthcheck.url=http://localhost:5050/status"```
 
-Incase the user always wants to report healthy, the property should be **explicitly** be made empty. Ex ```-Dprana.host.healthcheck.url="
+Incase the user always wants to report healthy, the property should be **explicitly** be made empty. Ex ```"-Dprana.host.healthcheck.url="```
 
 *Example Request:*
 ```
