@@ -1,5 +1,4 @@
 * [[Home]]
 * [[Features]]
 * [[Getting Started]]
-* [[History]]
-* [[FAQ]]
+* [[HTTP API]]
