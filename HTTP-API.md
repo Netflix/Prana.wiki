@@ -1,6 +1,6 @@
 # Description of the HTTP API
 
-# Health of Prana
+### Health of Prana
 ```
 GET /ping
 ```
