@@ -5,7 +5,7 @@ As a sidecar application, Prana is conceptually “attached” to the main appli
 
 We use Prana extensively within Netflix alongside application built in non-jvm programming language like Python and NodeJS or services like Memcached, Spark and Hadoop.
 
-# Features in version 0.1
+# Features
 * Advertising applications via the [Eureka](https://github.com/Netflix/eureka) Service Discovery Service
 * Discovery of hosts of an application via [Eureka](https://github.com/Netflix/eureka)
 * Health Check of services
