@@ -3,7 +3,7 @@ Prana is a [Karyon](https://github.com/Netflix/karyon) & [RxNetty](https://githu
 
 As a sidecar application, Prana is conceptually “attached” to the main application and complements it by providing features that are otherwise available as libraries within a JVM-based application.
 
-We use Prana extensively within Netflix alongside application built in non-jvm programming language like Python and NodeJS or services like Memcached, Spark and Hadoop.
+We use Prana extensively within Netflix alongside applications built in non-jvm programming language like Python and NodeJS or services like Memcached, Spark, and Hadoop.
 
 # Features
 * Advertising applications via the [Eureka](https://github.com/Netflix/eureka) Service Discovery Service
