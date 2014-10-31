@@ -9,7 +9,7 @@ Returns the health of the Prana application
 ```
 GET /ping HTTP/1.1
 ```
-*Example Respone:*
+*Example Response:*
 ```
 HTTP/1.1 200 OK
 Content-Type: text/plain
