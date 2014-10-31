@@ -1,4 +1,6 @@
-# Description of the HTTP API
+# Description of the API
+
+The Prana API tends to be REST. In future we might add other wire protocols such as Protocol Buffers or Thrift.
 
 ### Health of Prana
 ```
