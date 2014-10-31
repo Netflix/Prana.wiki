@@ -74,3 +74,24 @@ Content-Type: application/json
 ["hostname1", "hostname2", "hostname3"]
 ```
 
+### Health Check of application
+```
+GET /healthcheck HTTP/1.1
+```
+Prana makes an http connection to the app on behalf it has to report health checks when the ```/healthcheck``` endpoint is requested.
+
+The URL of the application running alongside Prana could be configured via a Dynamic Property which could be simply done via passing a JVM configuration like ```-Dprana.host.healthcheck.url=http://localhost:5050/status"```
+
+Incase the user always wants to report healthy, the property should be **explicitly** be made empty. Ex ```-Dprana.host.healthcheck.url="
+
+*Example Request:*
+```
+GET /healthcheck HTTP/1.1
+```
+*Example Response:*
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+<status>ok</status>
+```
