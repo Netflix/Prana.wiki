@@ -8,6 +8,7 @@ We use Prana extensively within Netflix alongside application built in non-jvm p
 # Features in version 0.1
 * Advertising applications via the [Eureka](https://github.com/Netflix/eureka) Service Discovery Service
 * Discovery of hosts of an application via [Eureka](https://github.com/Netflix/eureka)
+* Health Check of services
 * Load Balancing http requests via [Ribbon](https://github.com/Netflix/ribbon)
 * Fetching Dynamic Properties via [Archaius](https://github.com/Netflix/archaius)
 
