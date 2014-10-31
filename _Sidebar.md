@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Features]]
 * [[Getting Started]]
+* [[Configuration Options]]
 * [[HTTP API]]
