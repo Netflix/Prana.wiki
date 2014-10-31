@@ -91,7 +91,7 @@ GET /healthcheck HTTP/1.1
 *Example Response:*
 ```
 HTTP/1.1 200 OK
-Content-Type: application/json
+Content-Type: application/xml
 
 <status>ok</status>
 ```
