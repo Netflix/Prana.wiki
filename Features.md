@@ -1,4 +1,4 @@
-[Overview of key features]
+# Prana Features
 ###Discovery Registration
 Prana registers the parent application with [Eureka](https://github.com/Netflix/eureka) and hence makes the parent application “discoverable” inside the services infrastructure.
 
