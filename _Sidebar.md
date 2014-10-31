@@ -2,4 +2,4 @@
 * [[Features]]
 * [[Getting Started]]
 * [[Configuration Options]]
-* [[HTTP API]]
+* [[API]]
