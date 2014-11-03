@@ -1,7 +1,7 @@
 ## Client library configuration
 NetflixOSS java libraries allows extensive configuration using property files. Prana allows users to configure the libraries which are bundled by dropping appropriate configuration files.
 
-Please consult the documentation of Eureka, Ribbon, Hystrix and Archaius to configure each of them. 
+Please consult the documentation of [Eureka](https://github.com/Netflix/eureka), [Ribbon](https://github.com/Netflix/ribbon), [Hystrix](https://github.com/Netflix/hystrix) and [Archaius](https://github.com/Netflix/archaius) to configure each of them. 
 
 ## Prana Configuration
 In addition to the command line configuration that Prana supports which was covered in the [[Getting Started]] section, additional JVM arguments could be passed via PRANA_OPTS in your environment.
