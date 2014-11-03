@@ -23,7 +23,7 @@ OK
 ```
 GET /dynamicproperties?(list of property names)
 ```
-Returns a values of the property names. If a property is not present, the value is ```null``` for that particular property.
+Given a list of property names, returns a JSON map of property values. If a property is not present, the value is ```null``` for that particular property.
 
 *Example Request:*
 ```
@@ -42,7 +42,7 @@ Content-Type: application/json
 GET/POST/PUT/DELETE /proxy?vip=(vip name of a service)&path=(path on the vip) HTTP/1.1
 ```
 
-Prana uses the same http verb that is used while making a call to the ```/proxy``` endpoint in Ribbon and makes a call to the VIP on the Path. Ribbon continuously polls the hosts which are marked as UP in discovery for the VIP and load balances all outgoing http requests among all the hosts.
+Prana uses the same http verb that is used while making a call to the ```/proxy``` endpoint in Ribbon and makes a call to the VIP on the given path. Ribbon continuously polls Eureka for hosts marked as UP and load balances all outgoing http requests among the avilable hosts with matching vip address.
 
 *Example Request:*
 ```
@@ -82,9 +82,9 @@ GET /healthcheck HTTP/1.1
 ```
 Prana makes an http connection to the app on behalf it has to report health checks when the ```/healthcheck``` endpoint is requested.
 
-The URL of the application running alongside Prana could be configured via a Dynamic Property which could be simply done via passing a JVM configuration like ```"-Dprana.host.healthcheck.url=http://localhost:5050/status"```
+The URL of the application running alongside Prana can be configured via a Dynamic Property, for example by passing a JVM configuration like ```"-Dprana.host.healthcheck.url=http://localhost:5050/status"```
 
-Incase the user always wants to report healthy, the property should be **explicitly** made empty. Ex ```"-Dprana.host.healthcheck.url="```
+In case the user always wants to report healthy, the property should be **explicitly** set to an empty string. For exmample, ```"-Dprana.host.healthcheck.url="```
 
 *Example Request:*
 ```
