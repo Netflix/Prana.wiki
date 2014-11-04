@@ -7,11 +7,10 @@ Prana supports the following command line arguments -
 
 ```
 -a (--app-name) VAL    : Parent application name
--p (--http-port-api) N : Http Port of Prana Serve
+-p (--http-port-api) N : Http Port of Prana Server
+-c (--config) VAL      : Prana configuration file
 ```
 
 Users could choose to use upstart, systemd or any other appropriate process supervision mechanism to run Prana.
 
-For e.g.
-$ sudo /etc/init.d/prana start
-$ sudo /etc/init.d/prana stop
+Prana doesn't daemonize itself so user's process supervision system can take full control around how to daemonize it. By default Prana logs into STDOUT, but this could be changed by overriding log4j properties in the user defined configuration file.
