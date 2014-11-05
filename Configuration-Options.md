@@ -4,9 +4,12 @@ NetflixOSS java libraries allows extensive configuration using property files. P
 Please consult the documentation of [Eureka](https://github.com/Netflix/eureka), [Ribbon](https://github.com/Netflix/ribbon), [Hystrix](https://github.com/Netflix/hystrix) and [Archaius](https://github.com/Netflix/archaius) to configure each of them. 
 
 ## Prana Configuration
-In addition to the command line configuration that Prana supports which was covered in the [[Getting Started]] section, additional JVM arguments could be passed via PRANA_OPTS in your environment.
+The command line configuration that Prana supports was covered in the [[Getting Started]] section. Users could set any of the properties that Prana references internally and any other properties that is needed by any of the client libraries in a property file, which could be passed to Prana via the ```-c``` or the ```--config``` switch.
 
-For example the external health check URL could be setup using PRANA_OPTS. The following example shows how Prana could be used to check do health checks for Mesos Master if it runs on the default 5050 port.
+A sample property file is present here.
+
+Prana could be invoked with the property file -
+
 ```
-PRANA_OPTS="-Dprana.host.healthcheck.url=http://localhost:5050/status"
+/opt/Prana/bin/Prana -c /etc/default/prana.properties
 ```
