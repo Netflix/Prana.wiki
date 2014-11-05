@@ -1,5 +1,7 @@
 # Download
-You can download a standalone jar of current release from [here](http://dl.bintray.com/netflixoss/Prana/Prana-0.0.1.zip)
+You can download a distribution of current release from [here](http://dl.bintray.com/netflixoss/Prana/Prana-0.0.1.zip)
+
+The Prana distribution is shipped as a zip file which contains the scripts and all the jars which it depends on. Prana is built with JDK 7, so systems with JRE 7 or above should be able to run Prana.
 
 # Installation
 Prana is a standalone JVM application which by default is configured to listen on port 8078, but could be changed by passing the port number via a command line argument.
