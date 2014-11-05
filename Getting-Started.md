@@ -1,5 +1,5 @@
 # Download
-You can download a standalone jar of current release from [here](https://bintray.com/)
+You can download a standalone jar of current release from [here](http://dl.bintray.com/netflixoss/Prana/Prana-0.0.1.zip)
 
 # Installation
 Prana is a standalone JVM application which by default is configured to listen on port 8078, but could be changed by passing the port number via a command line argument.
