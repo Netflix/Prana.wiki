@@ -13,3 +13,7 @@ Prana could be invoked with the property file -
 ```
 /opt/Prana/bin/Prana -c /etc/default/prana.properties
 ```
+
+This methodology enables users to externalize configuration options from the Prana application itself. This works great if there is a single environment or configuration file is generated via a Configuration Management tool.
+
+However passing reference of a single configuration file via the ```-c``` switch is not the only configuration option. Users could add a directory containing property files reflecting properties specific to different environments and Prana would load them via Archaius. Please see [here](https://github.com/aspyker/acmeair-netflix/tree/cassandra/acmeair-webapp/src/main/resources) for an example.
