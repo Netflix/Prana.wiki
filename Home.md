@@ -15,3 +15,4 @@ We use Prana extensively within Netflix alongside applications built in non-jvm 
 # Road Map
 * Ability to extend the http api by adding custom RxNetty request handler via Groovy scripts. [More Details](https://github.com/netflix/Prana/issues/4)
 * Add support for command based Health Check handlers
+* Consideration of moving external configuration support from Prana down into Karyon 2.0 base.
