@@ -42,7 +42,7 @@ Content-Type: application/json
 GET/POST/PUT/DELETE /proxy?vip=(vip name of a service)&path=(path on the vip) HTTP/1.1
 ```
 
-Prana uses the same http verb that is used while making a call to the ```/proxy``` endpoint in Ribbon and makes a call to the VIP on the given path. Ribbon continuously polls Eureka for hosts marked as UP and load balances all outgoing http requests among the avilable hosts with matching vip address.
+Prana uses the same http verb that is used while making a call to the ```/proxy``` endpoint in Ribbon and makes a call to the VIP on the given path. Ribbon continuously polls Eureka for hosts marked as UP and load balances all outgoing http requests among the available hosts with matching vip address.
 
 *Example Request:*
 ```
@@ -60,13 +60,13 @@ Content-Type: application/json
 
 ### Discover Hosts of an Application from Eureka
 ```
-GET /hosts?appName=(application name)&vip=(VIP Name, this is optional)
+GET /eureka/hosts?appName=(application name)&vip=(VIP Name, this is optional)
 ```
 Returns a list of hosts which are marked as UP in Eureka for the specific application and VIP passed as query parameters. If a VIP name is passed we filter the hosts matching that VIP name.
 
 *Example Request:*
 ```
-GET /hosts?appName=wonderapp HTTP/1.1
+GET /eureka/hosts?appName=wonderapp HTTP/1.1
 ```
 *Example Response:*
 ```
